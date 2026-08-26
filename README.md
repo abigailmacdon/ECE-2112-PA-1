@@ -90,22 +90,37 @@ Ada Lovelace -> ada.lovelace
 ```
 
 # **C. Bookend Swap Problem**
+This function is also a user-defined function that unpacks a list of three variable that uses a list concatenation operation to make a function that exchanges the first and last elements of the variable while making sure to keep the original order of the middle variables.
 
 The following string operations were used in this problem:
 
-• **` yey`**
+• **`swap_bookends()`**
 
-• **`rotate word ()`**
+• **`first, *middle, last = items`** - this shows that the list is separated into three parts:
 
-• **` `**
+  - `first`: this stores the first element.
+  - `*middle`: has the elements between the first and last. It has asterisk because the middle elements could have more than one element in the list.
+  - `last`: this stores the last element.
 
-• **` `**
+• **`[first]`** and **`[last]`** - the first and last element have square brackets to make them into a list.
 
+• **`middle`** - the middle does not have a bracket as it is already a list.
 
+• **`+`** - this concatenation now joins the three list together.
 
-```python
-def rotate_word(text):
-  return text[1:] + text[0}
+• **`print`** - after all of it, with the help of print functions it displays the result of the new lists.
+
+**EXAMPLE:**
+```text
+[1, 2, 3, 4, 5, 6]
+
+[first] = [1]
+middle = [2, 3, 4, 5]
+[last] = [6[
+```
+this will be the output after combining them all:
+```text
+[6, 2, 3, 4, 5, 1]
 ```
 
 Thank you for reading!
