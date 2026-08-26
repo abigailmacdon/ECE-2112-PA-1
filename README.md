@@ -134,4 +134,7 @@ August 23, 2025:
   - Initial README output uploaded.
 
 August 25, 2025
-  - Draft README file
+  - Draft README file.
+
+August 26, 2026
+ - Finalization of the content on README file.
