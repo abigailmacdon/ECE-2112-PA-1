@@ -1,44 +1,92 @@
 # **ECE-2112-PA-1**
 **Made by: Abigail T. Macdon | 2ECE-B**
 
-This repository contains the content of the *Programming Assignment 1* on the course subject **"Advanced Computer Programming and Algorithms"** on the First Semester of A.Y. 2026-2027. It includes three Python problems based on **Module 1 - Base Computing with Python.**
+This repository contains the content of the *Programming Assignment 1* on the course subject **"Advanced Computer Programming and Algorithms"** on the First Semester of A.Y. 2026-2027. 
+
+It includes three Python problems based on **Module 1 - Base Computing with Python** which are the following:
+
+  **A. Word Rotation Problem**
+  
+  **B. Username builder Problem**
+  
+  **C. Bookend Swap Problem**
 
 # **A. Word Rotation Problem**
 Create a function that accepts a non-empty string and moves the first character of a word to the end while still keeping all other characters in original order.
 
 The following string operations were used in this problem:
 
-• **` `**
+• **`rotate_word()`** - a function that accepts a non-empty string, in which this case is a **`text`** and returns the given modified string.
 
-• **`rotate word ()`**
+• **`text[1:]`** - this is one of the examples of using a string slicing as the **`1`** represents the "y" in the given string and the **`:`** means that we need to specify the range, in this case all of the succeeding characters including the first character.
 
-• **` `**
+**EXAMPLE:**
+```text
+python -> ython
+012345 -> 12345
+```
 
-• **` `**
+• **`text[0]`** - in this case, this uses a string indexing in which shows that the first character or the **`0`** index in the text will be moved at the very end of the string
 
+**EXAMPLE:**
+
+``` text
+python -> ythonp
+012345 -> 123450
+```
+
+• **`+`** - this is a string concatenation operator that combines the two strings into one string.
+
+**EXAMPLE:**
 
 ```python
-def rotate_word(text):
-  return text[1:] + text[0}
+return text[1:] + text[0]
 ```
-# **B. Username Builder Problem**
 
+will now become like this:
+
+``` text
+"ython" + "p" = ythonp
+```
+
+• **`print()`** - this now will display the returned result to the user so it can show the output of each test.
+
+# **B. Username Builder Problem**
+In this problem, the username builder converts all the given first and last names to lowercases, removes the space between them, and joins them with one period (.), in order to create a username.
 
 The following string operations were used in this problem:
 
-• **` `**
+• **`make_username()`** - this is a user-defined function created for this problem. In this case, it accepts two strings named **`first_name`** and **`last_name`**. 
 
-• **`rotate word ()`**
+• **`.lower`** - it is a string method that converts all uppercase letters to lowercase letters.
 
-• **` `**
+```text
+"AdA" -> "ada"
+```
 
-• **` `**
+• **`.replace`** - this is also a string method that replaces one part of a string with another. In this particular problem, it needed to remove the space, so, the **`" "`** represents a space and **`""`** shows that there should be no spaces available.
 
+**EXAMPLE:**
 
+```text
+"Ada Lovelace" -> "AdaLovelace"
+```
+• **`.`** - as it is a username, a period between the first and last names is used to differentiate the two.
+
+• **`+`** - this was also used as the previous one, a string concatenation operator to combines the processed lowercased first names, period, and lowercased last names.
+
+**EXAMPLE:**
 
 ```python
-def rotate_word(text):
-  return text[1:] + text[0}
+return first_name + "." + last_name
+```
+
+• **`print()`** - displays the results of each tests case.
+
+It should show the output of names like this after you shift + enter it:
+
+```text
+Ada Lovelace -> ada.lovelace
 ```
 
 # **C. Bookend Swap Problem**
