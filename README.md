@@ -1,7 +1,7 @@
 # **ECE-2112-PA-1**
 **Made by: Abigail T. Macdon | 2ECE-B**
 
-This repository contains the content of the *Programming Assignment 1* on the course subject **"Advanced Computer Programming and Algorithms"** on the First Semester of A.Y. 2026-2027. 
+This repository contains the contents of the *Programming Assignment 1* for the course subject **"Advanced Computer Programming and Algorithms"** for the First Semester of A.Y. 2026-2027. 
 
 It includes three Python problems based on **Module 1 - Base Computing with Python** which are the following:
 
